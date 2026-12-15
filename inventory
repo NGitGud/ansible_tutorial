@@ -1,2 +1,5 @@
+[web_servers]
 nimo@192.168.1.222
+
+[db_servers]
 nimo@192.168.1.223
